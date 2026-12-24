@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/JobAssistant.Cli/JobAssistant.Cli.csproj" />
+    <Project Path="src/JobAssistant.Core/JobAssistant.Core.csproj" />
+    <Project Path="src/JobAssistant.Infrastructure/JobAssistant.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/JobAssistant.Tests/JobAssistant.Tests.csproj" />
+  </Folder>
+</Solution>
